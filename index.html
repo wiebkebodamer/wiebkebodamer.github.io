@@ -3,77 +3,177 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wiebke — Personal Website</title>
+  <title>Wiebke G. Bodamer</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="header">
-    <nav class="nav">
-      <a href="#" class="nav-logo">Wiebke</a>
-      <button class="nav-toggle" aria-label="Toggle navigation">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
   <main>
     <section class="hero" id="hero">
-      <h1>Hi, I'm Wiebke</h1>
-      <p class="tagline">Developer &amp; creator of things on the web.</p>
-      <a href="#projects" class="btn">View my work</a>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="container hero-layout">
+        <div class="hero-photo-wrap">
+          <img src="IMG_3182.jpg" alt="Photo of Wiebke" class="hero-photo">
+          <div class="hero-social">
+            <a href="https://scholar.google.com/citations?user=xPAFuVgAAAAJ&hl=en" target="_blank" class="social-icon" aria-label="Google Scholar">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm0 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/wiebke-bodamer" target="_blank" class="social-icon" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="mailto:w.g.bodamer@tue.nl" class="social-icon" aria-label="Email">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-text">
+          <h1>Hi, I'm <span class="accent">Wiebke</span></h1>
+          <p class="hero-intro">
+            A PhD student from the Netherlands exploring how users understand
+            generative AI tools and how to support interactions that align with
+            human values over time.
+          </p>
+          <div class="hero-cta">
+            <a href="#research" class="btn">View my research</a>
+            <a href="#about" class="btn btn-outline">More about me</a>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="about" id="about">
-      <h2>About</h2>
-      <p>
-        I'm a developer who enjoys building clean, useful software. I care about
-        good design, clear code, and making things that work well for people.
-        When I'm not coding, you can find me exploring new ideas and learning
-        something new.
-      </p>
+      <div class="container">
+        <h2><span class="section-number">01</span> About</h2>
+        <div class="about-content">
+          <p>
+            I am a third-year human-computer interaction PhD researcher at
+            <a href="https://www.tue.nl/" target="_blank">Eindhoven University of Technology</a>
+            in the Netherlands. I am fortunate to be advised by Professor
+            <a href="https://www.tue.nl/en/research/researchers/wijnand-ijsselsteijn" target="_blank">Wijnand IJsselsteijn</a>
+            and part of the
+            <a href="https://www.tue.nl/en/research/research-groups/innovation-sciences/human-technology-interaction" target="_blank">Human-Technology Interaction Group</a>.
+            My research examines how users understand generative AI tools and how to
+            support mental models that align with actual system capabilities while
+            prioritizing human values over time.
+          </p>
+          <p>
+            Before my PhD, I worked as a UX researcher at Zoovu, where I conducted
+            user research studies such as interviews or usability testing to identify
+            user needs and design opportunities while collaborating with product and
+            customer-facing teams. I hold a Bachelor's degree in Educational Sciences
+            from the University of Cologne and a Master's degree in Social Psychology
+            from the University of Groningen.
+          </p>
+        </div>
+        <a href="#" class="btn cv-btn" target="_blank">Download CV &rarr;</a>
+      </div>
     </section>
 
-    <section class="projects" id="projects">
-      <h2>Projects</h2>
-      <div class="project-grid">
-        <article class="project-card">
-          <h3>Project One</h3>
-          <p>A brief description of the project and what it does.</p>
-          <a href="#" class="project-link">View project &rarr;</a>
-        </article>
-        <article class="project-card">
-          <h3>Project Two</h3>
-          <p>A brief description of the project and what it does.</p>
-          <a href="#" class="project-link">View project &rarr;</a>
-        </article>
-        <article class="project-card">
-          <h3>Project Three</h3>
-          <p>A brief description of the project and what it does.</p>
-          <a href="#" class="project-link">View project &rarr;</a>
-        </article>
+    <section class="research" id="research">
+      <div class="container">
+        <h2><span class="section-number">02</span> Research</h2>
+        <ul class="publication-list">
+          <li class="publication-item">
+            <span class="pub-year">2026</span>
+            <div class="pub-content">
+              <p class="pub-title">Users' Mental Models Within Human-AI Interaction &ndash; A Systematic Scoping Review</p>
+              <p class="pub-authors">Bodamer, W.G., Schoenmakers, S., Nunez Castellar, E.P., &amp; IJsselsteijn, W.A.</p>
+              <p class="pub-venue"><em>AI &amp; Society</em> &middot; Under review</p>
+            </div>
+          </li>
+          <li class="publication-item">
+            <span class="pub-year">2026</span>
+            <div class="pub-content">
+              <p class="pub-title">Understanding Psychological Tensions in Human-AI Collaboration: Knowledge Worker's Experiences When Relying on Generative AI</p>
+              <p class="pub-authors">Bodamer, W.G., Zhang, C., &amp; IJsselsteijn, W.A.</p>
+              <p class="pub-venue"><em>Computers in Human Behavior Reports</em> &middot; Under review</p>
+            </div>
+          </li>
+          <li class="publication-item">
+            <span class="pub-year">2023</span>
+            <div class="pub-content">
+              <p class="pub-title">The working memory approach of persuasion: Induced eye movements lead to more social media self-control behaviours</p>
+              <p class="pub-authors">Dijkstra, A. &amp; Bodamer, W.G.</p>
+              <p class="pub-venue"><em>British Journal of Social Psychology</em></p>
+              <a href="https://doi.org/10.1111/bjso.12672" target="_blank" class="pub-link">DOI &rarr;</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="teaching" id="teaching">
+      <div class="container">
+        <h2><span class="section-number">03</span> Teaching &amp; Service</h2>
+        <div class="teaching-list">
+          <div class="teaching-item">
+            <span class="teaching-role">Peer Review</span>
+            <div>
+              <h3>AI &amp; Society <span class="teaching-year">2025</span></h3>
+              <p>Reviewed two manuscripts for the journal</p>
+            </div>
+          </div>
+          <div class="teaching-item">
+            <span class="teaching-role">Guest Lecture</span>
+            <div>
+              <h3>Human-Centered AI <span class="teaching-year">2025</span></h3>
+              <p>Lecture on intelligence calibration &middot; Eindhoven University of Technology</p>
+            </div>
+          </div>
+          <div class="teaching-item">
+            <span class="teaching-role">Teaching Assistant</span>
+            <div>
+              <h3>UX Design <span class="teaching-year">2023</span></h3>
+              <p>Guided students through the full UX design cycle for a warm technology challenge &middot; Eindhoven University of Technology</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="currently" id="currently">
+      <div class="container">
+        <h2><span class="section-number">04</span> Currently</h2>
+        <div class="currently-grid">
+          <div class="currently-card">
+            <span class="currently-icon">
+              <svg width="32" height="32" viewBox="0 0 800 800" fill="none"><path d="M400 0C179.1 0 0 179.1 0 400s179.1 400 400 400 400-179.1 400-400S620.9 0 400 0z" fill="#58CC02"/><path d="M400 680c-22 0-40-18-40-40V360c0-22 18-40 40-40s40 18 40 40v280c0 22-18 40-40 40z" fill="#fff"/><path d="M530 300c0 71.8-58.2 130-130 130s-130-58.2-130-130 58.2-130 130-130 130 58.2 130 130z" fill="#fff"/><circle cx="370" cy="280" r="30" fill="#1E1E1E"/><circle cx="430" cy="280" r="30" fill="#1E1E1E"/><circle cx="378" cy="272" r="10" fill="#fff"/><circle cx="438" cy="272" r="10" fill="#fff"/></svg>
+            </span>
+            <div>
+              <h3>Duolingo</h3>
+              <p>Learning Italian</p>
+              <p class="streak">🔥 <span id="duo-streak"></span> day streak</p>
+            </div>
+          </div>
+          <div class="currently-card">
+            <span class="currently-icon">📖</span>
+            <div>
+              <h3>Reading</h3>
+              <p><em>Gilead</em> by Marilynne Robinson</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="contact" id="contact">
-      <h2>Get in touch</h2>
-      <p>Have a question or want to work together? Drop me a line.</p>
-      <a href="mailto:hello@example.com" class="btn">Send an email</a>
+      <div class="container contact-inner">
+        <h2><span class="section-number">05</span> Get in touch</h2>
+        <p>Interested in my research or want to collaborate? I'd love to hear from you.</p>
+        <a href="mailto:w.g.bodamer@tue.nl" class="btn">Send me an email</a>
+      </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="social-links">
-      <a href="https://github.com/" aria-label="GitHub">GitHub</a>
-      <a href="https://linkedin.com/" aria-label="LinkedIn">LinkedIn</a>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Wiebke G. Bodamer &middot; Built with <a href="https://claude.ai/claude-code" target="_blank" class="footer-claude">Claude Code</a></p>
+      <div class="footer-links">
+        <a href="https://scholar.google.com/citations?user=xPAFuVgAAAAJ&hl=en" target="_blank">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/wiebke-bodamer" target="_blank">LinkedIn</a>
+      </div>
     </div>
-    <p>&copy; 2026 Wiebke</p>
   </footer>
 
   <script src="script.js"></script>
